@@ -261,4 +261,6 @@ Testing was conducted before release. Automated results are available in [GitHub
 
 Report bugs through Issues or suggest changes through Pull Requests. Do not attach private messages, tokens, databases, or models trained on other people's conversations. Further accuracy improvements need separate data and evaluation; no release schedule is promised.
 
-Author: [Anton · JUST MADE](https://github.com/antonnvmail-sketch). Licensed under [MIT](LICENSE).
+[GitHub profile](https://github.com/antonnvmail-sketch) · Licensed under [MIT](LICENSE).
+
+**Anton Volkov · [justmade.su](https://justmade.su/) · [contact@justmade.su](mailto:contact@justmade.su)**
